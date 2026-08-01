@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=MuseoModerno:ital,wght@0,100..900;1,100..900&display=swap');
+
+.container{
+  width: 100%;
+  max-width: 1540px;
+  margin: 0 auto;
+}
+
+.museo{
+  font-family: "MuseoModerno", sans-serif;
+}
